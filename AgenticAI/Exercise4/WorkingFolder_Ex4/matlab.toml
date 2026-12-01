@@ -1,0 +1,26 @@
+name = "WorkingFolder_Ex4"
+
+[project]
+startup-files = [
+    "utilities/setupExercise4.m",
+]
+
+[project.labels.Classification]
+Test = [
+]
+Derived = [
+]
+Design = [
+    "data/sldemo_househeat_data.m",
+]
+Other = [
+]
+Convenience = [
+]
+None = [
+]
+Artifact = [
+]
+
+[simulink]
+cache-folder = "work"

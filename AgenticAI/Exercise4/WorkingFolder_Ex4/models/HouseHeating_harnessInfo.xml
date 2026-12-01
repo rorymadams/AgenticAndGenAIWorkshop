@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HarnessInformation>
+  <Harness>
+    <P Name="Name">component_07E2FEA0820B00EF_final_harness</P>
+    <P Name="Description"/>
+    <P Name="CreatedBy">Armando</P>
+    <P Name="CreatedOn">Wed Nov 18 22:45:25 2026</P>
+    <P Name="ModifiedBy">Armando</P>
+    <P Name="LastSaved">Wed Nov 18 22:45:38 2026</P>
+    <P Name="Owner">33</P>
+    <P Name="OwnerType">SS_HARNESS</P>
+    <P Name="OwnerPath">Thermostat</P>
+    <P Name="Directory"/>
+    <P Name="FileName">component_07E2FEA0820B00EF_final_harness.slx</P>
+    <P Name="SavedVersion">26.2</P>
+    <P Name="HarnessUUID">69c0c8e3-a940-43a7-bb55-e25df1b416d1</P>
+    <P Name="HarnessConnectionsMap">0,1,2|0|0,0,0,0||</P>
+    <P Name="VerificationMode">0</P>
+    <P Name="HarnessOwnerCheckSum">0,0,0,0</P>
+    <P Name="RebuildOnOpen">false</P>
+    <P Name="RebuildModelData">false</P>
+    <P Name="Graphical">false</P>
+    <P Name="DriveFcnCallWithTS">true</P>
+    <P Name="ScheduleInitTermReset">false</P>
+    <P Name="AutoShapeInputs">false</P>
+    <P Name="SLDVCompatible">no</P>
+    <P Name="SynchronizationMode">1</P>
+    <P Name="IsImported">false</P>
+    <P Name="PostRebuildCB"/>
+    <P Name="IsCodeContext">false</P>
+    <P Name="SchedulerBlock">1</P>
+    <P Name="SourceTypeString">Signal Editor</P>
+    <P Name="SinkTypeString">Outport</P>
+    <P Name="CustomSourcePath"/>
+    <P Name="CustomSinkPath"/>
+    <P Name="BlockSIDs">6|20|0|0|0|0|0</P>
+    <P Name="ExistingBuildFolder"/>
+    <P Name="FunctionInterfaceName"/>
+    <P Name="SysArchSUTModel"/>
+  </Harness>
+  <ModelMetadata>
+    <P Name="ModelUUID">1f23b525-e10f-4a91-a6f7-647cb2336719</P>
+    <P Name="OwnerBDName">HouseHeating</P>
+  </ModelMetadata>
+</HarnessInformation>
