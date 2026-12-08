@@ -1,12 +1,13 @@
 %[text] #  Simulink Copilot Example
-%[text]  An AI assistant optimized for Simulink and designed to improve your productivity with Model-Based Design.
+%[text]  An AI assistant optimized for Simulink and designed to improve your productivity 
 %[text] - Chat & Learn​
 %[text] - Understand ​
 %[text] - Search​
 %[text] - Analyze & Implement​
 %[text] - Diagnose & Fix \
-%[text] [Understand Models and Errors Using Simulink Copilot - MATLAB & Simulink](https://www.mathworks.com/help/releases/R2026a/simulink-copilot/ug/explain-models-and-errors-using-simulink-copilot.html#mw_3eb93138-7c54-4173-868c-3e5b16c97d73)
-%[text] [Write Effective Prompts for Simulink Copilot - MATLAB & Simulink](https://www.mathworks.com/help/simulink-copilot/ug/write-effective-prompts-for-simulink-copilot.html)
+%[text] **Documentation:**
+%[text] - [Understand Models and Errors Using Simulink Copilot - MATLAB & Simulink](https://www.mathworks.com/help/releases/R2026a/simulink-copilot/ug/explain-models-and-errors-using-simulink-copilot.html#mw_3eb93138-7c54-4173-868c-3e5b16c97d73)
+%[text] - [Write Effective Prompts for Simulink Copilot - MATLAB & Simulink](https://www.mathworks.com/help/simulink-copilot/ug/write-effective-prompts-for-simulink-copilot.html) \
 %[text] 
 %[text] ### Exploring a Model
 %[text] A colleague has provided you a model he received from a fellow researcher. He does not know how it works but thinks it will help with a project you have just been assigned to. You need to explore the model to understand what it does and how to adjust it.
